@@ -2,7 +2,7 @@
 
 Kit aberto (MIT) que ensina as novidades do MCP de 24/11/2026 (Skills over MCP, Tasks, Elicitation; File Uploads só citado) com uma lojinha na Black Friday.
 
-- Repo: `inematds/mcp2-na-pratica`. Autor dos commits: `inematds <inematds@gmail.com>`.
+- Repo: `linnoff88-dev/mcp2-na-pratica`. Autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>`.
 - Python: `.venv` com `mcp==2.3.0` e `pytest`. Testes: `.venv/bin/python -m pytest -q` (todos precisam passar).
 - O SDK 2.3.0 não traz as extensões de skills nem de tasks: elas estão em `servidor.py` (`SkillsExtension`, `TasksExtension`) e o lado cliente em `loja_cliente.py`. Elicitation usa o SDK (`Resolve` + `Elicit`).
 - Nunca alterar `exemplos/produtos.csv` em execução; o servidor trabalha em `LOJA_TRABALHO` (padrão `trabalho/`, fora do git).

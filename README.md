@@ -1,6 +1,6 @@
 # MCP 2 na prática — a lojinha na Black Friday
 
-[![MCP 2 na prática](guia/assets/banner.jpg)](https://inematds.github.io/mcp2-na-pratica/guia/)
+[![MCP 2 na prática](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)** · Licença MIT
 
@@ -10,15 +10,15 @@
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo, sem jargão): **https://inematds.github.io/mcp2-na-pratica/guia/**
+Guia completo (landing + passo a passo, sem jargão): **https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica/guia/**
 
 ## Como começar (sem instalar nada à mão)
 
 Abra o Claude Code (v2.1.331 ou mais novo) ou o Codex e cole:
 
-> Leia o repositório https://github.com/inematds/mcp2-na-pratica (o README, o COMO-LIGAR-NO-CLAUDE.md e a pasta exemplos). Me explique em linguagem simples as três novidades do MCP que ele mostra (o manual que vem junto, o trabalho em segundo plano e a pergunta antes de agir) e o que ainda não foi lançado. Depois olhe os conectores MCP que eu já uso e me diga quais ganham algo com essas novidades. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta separada, crie o ambiente, rode os testes e o demo, ligue o servidor "loja" no Claude Code no escopo local, me mostre onde ver /mcp e /skills e, no fim, me diga como tirar.
+> Leia o repositório https://github.com/linnoff88-dev/arckhe-mcp2-na-pratica (o README, o COMO-LIGAR-NO-CLAUDE.md e a pasta exemplos). Me explique em linguagem simples as três novidades do MCP que ele mostra (o manual que vem junto, o trabalho em segundo plano e a pergunta antes de agir) e o que ainda não foi lançado. Depois olhe os conectores MCP que eu já uso e me diga quais ganham algo com essas novidades. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta separada, crie o ambiente, rode os testes e o demo, ligue o servidor "loja" no Claude Code no escopo local, me mostre onde ver /mcp e /skills e, no fim, me diga como tirar.
 
-Não há versão online nem instalador: baixe o [ZIP do kit](https://github.com/inematds/mcp2-na-pratica/archive/refs/heads/main.zip) ou clone o repositório.
+Não há versão online nem instalador: baixe o [ZIP do kit](https://github.com/linnoff88-dev/arckhe-mcp2-na-pratica/archive/refs/heads/main.zip) ou clone o repositório.
 
 ---
 
@@ -46,7 +46,7 @@ Pré-requisitos: Python 3.10 ou mais novo; para ver a skill no Claude Code, Clau
 Precisa de Python 3.10 ou mais novo.
 
 ```bash
-git clone https://github.com/inematds/mcp2-na-pratica && cd mcp2-na-pratica
+git clone https://github.com/linnoff88-dev/arckhe-mcp2-na-pratica && cd mcp2-na-pratica
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python demo.py --auto
 ```
@@ -156,7 +156,7 @@ Veja [COMO-LIGAR-NO-CLAUDE.md](COMO-LIGAR-NO-CLAUDE.md). Testamos no Claude Code
 
 Quem faz: 🧠 pessoa · ⚙️ script
 
-1. 🧠 Clonar o repositório: `git clone https://github.com/inematds/mcp2-na-pratica`
+1. 🧠 Clonar o repositório: `git clone https://github.com/linnoff88-dev/arckhe-mcp2-na-pratica`
 2. ⚙️ Criar o ambiente: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`
 3. ⚙️ (Opcional) Refazer o catálogo de 300 produtos: `.venv/bin/python exemplos/gerar_produtos.py`
 4. ⚙️ Rodar os testes: `.venv/bin/python -m pytest -q`
@@ -175,4 +175,4 @@ Quem faz: 🧠 pessoa · ⚙️ script
 
 ## Licença
 
-MIT. Veja [LICENSE](LICENSE). Mais kits como este, grátis no inema.club, direto na internet.
+MIT. Veja [LICENSE](LICENSE). Mais kits como este, grátis no https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica, direto na internet.

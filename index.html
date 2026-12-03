@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-mcp2-na-pratica — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>arckhe-mcp2-na-pratica</h1><p>🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md) · Licença MIT</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica/guia/">Guia</a></div>
+<div class="wrap">
+<h1>MCP 2 na prática — a lojinha na Black Friday</h1>
+<p><a href="capa/capa.png">![MCP 2 na prática</a>](https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica/guia/)</p>
+<p><strong>🇧🇷 <a href="README.md">Português</a> · 🇺🇸 <a href="README.en.md">English</a> · 🇪🇸 <a href="README.es.md">Español</a></strong> · Licença MIT</p>
+<h2>O que é</h2>
+<p><strong>Você quer deixar a IA trabalhar nos seus programas sem explicar tudo de novo, sem ficar esperando e sem medo de ela fazer algo que não tem volta.</strong> MCP 2 na prática é um kit gratuito e aberto que mostra isso numa lojinha de mentira com 300 produtos. O MCP (Model Context Protocol) é o padrão aberto que liga a IA ao resto do software; em 24/11/2026 ele ganhou o manual que vem junto, o trabalho em segundo plano e a pergunta antes de agir. Serve para quem usa agentes como o Claude e para quem constrói conectores. "MCP 2.0" é só o apelido que circula: tudo aqui vem do anúncio da Anthropic e do blog oficial do MCP.</p>
+<h2>📖 Guia de uso</h2>
+<p>Guia completo (landing + passo a passo, sem jargão): <strong>https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica/guia/</strong></p>
+<h2>Como começar (sem instalar nada à mão)</h2>
+<p>Abra o Claude Code (v2.1.331 ou mais novo) ou o Codex e cole:</p>
+<p>> Leia o repositório https://github.com/linnoff88-dev/arckhe-mcp2-na-pratica (o README, o COMO-LIGAR-NO-CLAUDE.md e a pasta exemplos). Me explique em linguagem simples as três novidades do MCP que ele mostra (o manual que vem junto, o trabalho em segundo plano e a pergunta antes de agir) e o que ainda não foi lançado. Depois olhe os conectores MCP que eu já uso e me diga quais ganham algo com essas novidades. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta separada, crie o ambiente, rode os testes e o demo, ligue o servidor "loja" no Claude Code no escopo local, me mostre onde ver /mcp e /skills e, no fim, me diga como tirar.</p>
+<p>Não há versão online nem instalador: baixe o <a href="https://github.com/linnoff88-dev/arckhe-mcp2-na-pratica/archive/refs/heads/main.zip">ZIP do kit</a> ou clone o repositório.</p>
+<p>---</p>
+<p><strong>Você quer deixar a IA mexer nos preços da sua loja sem medo de estragar tudo?</strong> O MCP fez 2 anos em 24/11/2026 e ganhou o que faltava para isso: a IA recebe o <strong>playbook</strong> junto com as ferramentas, o trabalho demorado roda <strong>em segundo plano</strong>, e o servidor <strong>pergunta antes de agir</strong>.</p>
+<p>Este kit mostra as três coisas funcionando de verdade, num servidor MCP pequeno em Python, com uma lojinha de 300 produtos.</p>
+<p>!<a href="exemplos/demo-terminal.png">Demo no terminal</a></p>
+<h2>As 4 novidades em uma frase</h2>
+<table>
+<tr><th>Novidade</th><th>O que é</th><th>Status oficial</th></tr>
+<tr><th>**Skills over MCP**</th><th>O servidor entrega skills (o playbook de como usar as tools) junto com as tools; a IA só carrega quando precisa.</th><th>**Beta pública.** Claude Code ≥ v2.1.331. Não funciona em `claude -p`.</th></tr>
+<tr><th>**Tasks**</th><th>Trabalho longo vira tarefa em segundo plano: o servidor devolve um `taskId` na hora e o cliente acompanha.</th><th>**GA** (disponível)</th></tr>
+<tr><th>**Elicitation**</th><th>O servidor pausa e pergunta ao usuário: formulário (sim/não, digite o nome) ou link para dado sensível fora do chat.</th><th>**GA** (disponível)</th></tr>
+<tr><th>**File Uploads**</th><th>Mandar arquivo para o servidor MCP.</th><th>**Ainda não lançado** (&quot;rolling out soon&quot;). Este kit só menciona.</th></tr>
+</table>
+<h2>Instalação técnica</h2>
+<p>Pré-requisitos: Python 3.10 ou mais novo; para ver a skill no Claude Code, Claude Code v2.1.331 ou mais novo. Abaixo: como rodar, a saída real, os arquivos, o que o SDK faz, os testes e o processo.</p>
+<h2>Como rodar (3 comandos)</h2>
+<p>Precisa de Python 3.10 ou mais novo.</p>
+<pre>
+git clone https://github.com/linnoff88-dev/arckhe-mcp2-na-pratica &amp;&amp; cd mcp2-na-pratica
+python3 -m venv .venv &amp;&amp; .venv/bin/pip install -r requirements.txt
+.venv/bin/python demo.py --auto
+</pre>
+<p>Sem <code>--auto</code>, o demo pergunta para você (sim/não e o nome do produto). Para rodar os testes: <code>.venv/bin/python -m pytest -q</code>.</p>
+<h2>Saída real do demo</h2>
+<p>Copiada de <a href="exemplos/saida-demo.txt"><code>exemplos/saida-demo.txt</code></a> (as cores ficam no terminal):</p>
+<pre>
+MCP FAZ 2 ANOS — NA PRÁTICA
+Lojinha na Black Friday · servidor MCP &quot;loja&quot; (stdio)
+Conectado · protocolo 2026-07-28 · extensões: skills, tasks
+
+━━ PASSO 1 DE 3 — SKILL ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+O servidor entrega o playbook junto com as tools.
+
+→ skills/list
+  1 skill no servidor: promocao  (no Claude Code: loja:promocao)
+  Promoção de Black Friday sem prejuízo. Use antes de mudar qualquer preço da loja.
+  Manifesto: 2 arquivos com SHA-256
+
+→ resources/read skill://promocao/SKILL.md  (só quando precisa)
+  1. Margem mínima de 15% sobre o custo.
+  2. Nunca abaixo do custo.
+  3. Arredonde para ,90.
+  ✓ Skill carregada e conferida (tamanho + SHA-256 batem)
+
+━━ PASSO 2 DE 3 — TASK ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Trabalho longo roda em segundo plano. Ninguém trava.
+
+→ tools/call atualizar_precos  (20% off em 300 produtos)
+  Servidor devolveu na hora: task f443a089 · working
+→ tasks/get a cada 0,5 s
+  working   ███░░░░░░░░░░░░░░░░░  50 de 300
+  working   ███████░░░░░░░░░░░░░  100 de 300
+  working   ██████████░░░░░░░░░░  150 de 300
+  working   █████████████░░░░░░░  200 de 300
+  working   █████████████████░░░  250 de 300
+  completed ████████████████████  pronto
+  ✓ 299 preços novos no rascunho · 43 travados na margem de 15%
+
+━━ PASSO 3 DE 3 — PERGUNTA ANTES DE AGIR ━━━━━━━━━━━━━━━━━━━━━━
+O servidor pausa e pergunta. Você decide.
+
+→ tools/call publicar_precos
+  ? Servidor pergunta: &quot;Publicar 299 preços novos agora?&quot;
+  Resposta: NÃO
+  ✗ Usuário não confirmou. Nada publicado.
+
+→ tools/call publicar_precos
+  ? Servidor pergunta: &quot;Publicar 299 preços novos agora?&quot;
+  Resposta: SIM
+  ✓ 299 preços publicados na loja.
+
+→ tools/call apagar_produto SKU001  (destrutivo)
+  ? Servidor pergunta: &quot;Apagar não tem volta. Digite o nome exato: Caneca Azul P&quot;
+  Digitado: &quot;Caneca&quot;
+  ✗ Nome não confere (&#x27;Caneca&#x27;). SKU001 continua na loja.
+
+→ tools/call apagar_produto SKU001  (destrutivo)
+  ? Servidor pergunta: &quot;Apagar não tem volta. Digite o nome exato: Caneca Azul P&quot;
+  Digitado: &quot;Caneca Azul P&quot;
+  ✓ SKU001 (Caneca Azul P) apagado.
+
+FIM · Skills, Tasks e Elicitation num servidor só. Código aberto (MIT).
+</pre>
+<p>Um PNG por passo, prontos para vídeo (1920x1080): <a href="exemplos/passo1-skill.png"><code>passo1-skill.png</code></a>, <a href="exemplos/passo2-task.png"><code>passo2-task.png</code></a>, <a href="exemplos/passo3-pergunta.png"><code>passo3-pergunta.png</code></a>.</p>
+<h2>O que tem dentro</h2>
+<table>
+<tr><th>Arquivo</th><th>Para quê</th></tr>
+<tr><th>`servidor.py`</th><th>Servidor MCP &quot;loja&quot; (stdio): skill `promocao`, tools `atualizar_precos` (task), `publicar_precos` (pergunta sim/não) e `apagar_produto` (digite o nome).</th></tr>
+<tr><th>`skills/promocao/SKILL.md`</th><th>O playbook: margem mínima de 15%, final ,90, nunca abaixo do custo.</th></tr>
+<tr><th>`demo.py`</th><th>Cliente que liga o servidor e mostra os 3 passos no terminal. `--auto` responde sozinho.</th></tr>
+<tr><th>`loja_cliente.py`</th><th>O mínimo de cliente para skills e tasks (usado pelo demo e pelos testes).</th></tr>
+<tr><th>`tests/`</th><th>17 testes com pytest, todos contra o servidor de verdade (stdio).</th></tr>
+<tr><th>`exemplos/produtos.csv`</th><th>300 produtos fictícios (gerados por `exemplos/gerar_produtos.py`).</th></tr>
+<tr><th>`ferramentas/terminal_png.py`</th><th>Transforma a saída colorida do demo em PNG 1920x1080.</th></tr>
+<tr><th>`COMO-LIGAR-NO-CLAUDE.md`</th><th>Como ligar o servidor no Claude Code e ver `loja:promocao` em `/skills`.</th></tr>
+</table>
+<p>O servidor nunca altera <code>exemplos/produtos.csv</code>: ele trabalha numa cópia em <code>trabalho/</code> (ou na pasta da variável <code>LOJA_TRABALHO</code>).</p>
+<h2>O que o SDK Python `mcp` 2.3.0 já faz (e o que escrevemos à mão)</h2>
+<p>Conferido lendo o código do SDK instalado:</p>
+<table>
+<tr><th>Recurso</th><th>No SDK 2.3.0?</th><th>Como o kit resolve</th></tr>
+<tr><th>Elicitation (form)</th><th>**Sim.** `Resolve` + `Elicit` funcionam no protocolo novo (2026-07-28, pergunta volta como `input_required` e o cliente repete o pedido) e no antigo (pergunta pelo canal de volta).</th><th>Usa o SDK direto. Testado nos dois protocolos.</th></tr>
+<tr><th>Elicitation (url)</th><th>Sim (`ctx.elicit_url`).</th><th>Só citado: a lojinha não pede dado sensível.</th></tr>
+<tr><th>Extensões em geral</th><th>Sim: `Extension`, `MethodBinding`, `intercept_tool_call` no servidor; `ClientExtension` + `ResultClaim` no cliente.</th><th>É a base das duas extensões abaixo.</th></tr>
+<tr><th>Skills over MCP (`io.modelcontextprotocol/skills`)</th><th>**Não** vem pronta.</th><th>Escrita em `servidor.py` (`SkillsExtension`): `skills/list`, `skills/get`, arquivos por `resources/read`, `resources/directory/read`, manifesto com SHA-256 e tamanho.</th></tr>
+<tr><th>Tasks (`io.modelcontextprotocol/tasks`)</th><th>**Não** vem pronta (o SDK só tem os tipos antigos de 2025-11-25).</th><th>Escrita em `servidor.py` (`TasksExtension`): `CreateTaskResult`, `tasks/get`, `tasks/update`, `tasks/cancel`. Cliente sem a extensão recebe o resultado do jeito antigo, como a spec manda.</th></tr>
+<tr><th>File Uploads</th><th>Não (ainda não lançado).</th><th>Só mencionado.</th></tr>
+</table>
+<p>Limites honestos do kit: as tasks ficam só na memória do servidor (somem se ele reiniciar), o <code>ttlMs</code> é informado mas não apaga nada sozinho, e <code>tasks/update</code> só confirma o recebimento, porque <code>atualizar_precos</code> não pede nada no meio do caminho.</p>
+<h2>No Claude Code</h2>
+<p>Veja <a href="COMO-LIGAR-NO-CLAUDE.md">COMO-LIGAR-NO-CLAUDE.md</a>. Testamos no Claude Code 2.1.332: o servidor conecta pelo protocolo 2026-07-28 e <code>/skills</code> lista <code>loja:promocao</code> (prova em <a href="exemplos/prova-claude-code.txt"><code>exemplos/prova-claude-code.txt</code></a>).</p>
+<h2>O processo, do início ao fim</h2>
+<p>Quem faz: 🧠 pessoa · ⚙️ script</p>
+<p>1. 🧠 Clonar o repositório: <code>git clone https://github.com/linnoff88-dev/arckhe-mcp2-na-pratica</code></p>
+<p>2. ⚙️ Criar o ambiente: <code>python3 -m venv .venv && .venv/bin/pip install -r requirements.txt</code></p>
+<p>3. ⚙️ (Opcional) Refazer o catálogo de 300 produtos: <code>.venv/bin/python exemplos/gerar_produtos.py</code></p>
+<p>4. ⚙️ Rodar os testes: <code>.venv/bin/python -m pytest -q</code></p>
+<p>5. ⚙️ Ver o demo: <code>.venv/bin/python demo.py --auto</code> (ou sem <code>--auto</code> para responder você)</p>
+<p>6. 🧠 Ligar no Claude Code: <code>claude mcp add loja -- $PWD/.venv/bin/python $PWD/servidor.py</code>, depois <code>/mcp</code> e <code>/skills</code></p>
+<p>7. ⚙️ (Para vídeo) Gerar os PNGs: <code>.venv/bin/python demo.py --auto --ritmo 0 > /tmp/demo-cor.txt && python3 ferramentas/terminal_png.py /tmp/demo-cor.txt exemplos/</code> (precisa de <code>pip install pillow</code>)</p>
+<h2>Fontes oficiais</h2>
+<ul>
+<li>Artigo da Anthropic: <https://claude.com/resources/articles/skills-over-mcp-tasks-and-more></li>
+<li>Blog do MCP: <https://blog.modelcontextprotocol.io/posts/mcp-turns-two></li>
+<li>MCP no Claude Code: <https://code.claude.com/docs/en/mcp></li>
+<li>Extensão Skills: <https://modelcontextprotocol.io/extensions/skills/overview></li>
+<li>Extensão Tasks: <https://modelcontextprotocol.io/extensions/tasks/overview></li>
+<li>Elicitation (spec 2026-07-28): <https://modelcontextprotocol.io/specification/2026-07-28/client/elicitation></li>
+</ul>
+<h2>Licença</h2>
+<p>MIT. Veja <a href="LICENSE">LICENSE</a>. Mais kits como este, grátis no https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica, direto na internet.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-mcp2-na-pratica">arckhe-mcp2-na-pratica</a></div>
+</body>
+</html>

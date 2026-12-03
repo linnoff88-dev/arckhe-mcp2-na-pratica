@@ -17,7 +17,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 LARGURA, ALTURA = 1920, 1080
-FUNDO = "#0c0c10"
+FUNDO = "#0a0a14"
 BARRA = "#16161d"
 TEXTO = "#e8e8ea"
 CORES = {"93": "#FACC15", "92": "#4ade80", "91": "#f87171", "96": "#67e8f9", "90": "#8b8b96", "97": "#ffffff"}

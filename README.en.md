@@ -1,6 +1,6 @@
 # MCP 2 in practice — the little shop on Black Friday
 
-[![MCP 2 in practice](guia/assets/banner-en.jpg)](https://inematds.github.io/mcp2-na-pratica/guia/en/)
+[![MCP 2 in practice](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)** · MIT License
 
@@ -10,15 +10,15 @@
 
 ## 📖 Usage guide
 
-Full guide (landing page + step by step, no jargon): **https://inematds.github.io/mcp2-na-pratica/guia/en/**
+Full guide (landing page + step by step, no jargon): **https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica/guia/en/**
 
 ## How to start (without installing anything by hand)
 
 Open Claude Code (v2.1.331 or newer) or Codex and paste:
 
-> Read the repository https://github.com/inematds/mcp2-na-pratica (the README, COMO-LIGAR-NO-CLAUDE.md and the exemplos folder). Explain to me in plain language the three new MCP features it shows (the manual that comes along, background work, and asking before acting) and what has not been released yet. Then look at the MCP connectors I already use and tell me which ones gain something from these new features. Do not install or change anything before I say yes. Once I say yes: download the kit into a separate folder, create the environment, run the tests and the demo, connect the "loja" server to Claude Code in local scope, show me where to see /mcp and /skills and, at the end, tell me how to remove it.
+> Read the repository https://github.com/linnoff88-dev/arckhe-mcp2-na-pratica (the README, COMO-LIGAR-NO-CLAUDE.md and the exemplos folder). Explain to me in plain language the three new MCP features it shows (the manual that comes along, background work, and asking before acting) and what has not been released yet. Then look at the MCP connectors I already use and tell me which ones gain something from these new features. Do not install or change anything before I say yes. Once I say yes: download the kit into a separate folder, create the environment, run the tests and the demo, connect the "loja" server to Claude Code in local scope, show me where to see /mcp and /skills and, at the end, tell me how to remove it.
 
-There is no online version or installer: download the [kit ZIP](https://github.com/inematds/mcp2-na-pratica/archive/refs/heads/main.zip) or clone the repository.
+There is no online version or installer: download the [kit ZIP](https://github.com/linnoff88-dev/arckhe-mcp2-na-pratica/archive/refs/heads/main.zip) or clone the repository.
 
 ---
 
@@ -46,7 +46,7 @@ Prerequisites: Python 3.10 or newer; to see the skill in Claude Code, Claude Cod
 You need Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/inematds/mcp2-na-pratica && cd mcp2-na-pratica
+git clone https://github.com/linnoff88-dev/arckhe-mcp2-na-pratica && cd mcp2-na-pratica
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python demo.py --auto
 ```
@@ -158,7 +158,7 @@ See [COMO-LIGAR-NO-CLAUDE.md](COMO-LIGAR-NO-CLAUDE.md). We tested on Claude Code
 
 Who does it: 🧠 person · ⚙️ script
 
-1. 🧠 Clone the repository: `git clone https://github.com/inematds/mcp2-na-pratica`
+1. 🧠 Clone the repository: `git clone https://github.com/linnoff88-dev/arckhe-mcp2-na-pratica`
 2. ⚙️ Create the environment: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`
 3. ⚙️ (Optional) Rebuild the 300-product catalog: `.venv/bin/python exemplos/gerar_produtos.py`
 4. ⚙️ Run the tests: `.venv/bin/python -m pytest -q`
@@ -177,4 +177,4 @@ Who does it: 🧠 person · ⚙️ script
 
 ## License
 
-MIT. See [LICENSE](LICENSE). More kits like this one, free at inema.club, right on the internet.
+MIT. See [LICENSE](LICENSE). More kits like this one, free at https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica, right on the internet.
