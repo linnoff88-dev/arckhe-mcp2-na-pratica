@@ -1,6 +1,6 @@
 # MCP 2 in practice — the little shop on Black Friday
 
-[![MCP 2 in practice](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica/guia/en/)
+[![MCP 2 in practice](https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica/guia/)](https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)** · MIT License
 

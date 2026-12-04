@@ -1,6 +1,6 @@
 # MCP 2 en la práctica — la tiendita en el Black Friday
 
-[![MCP 2 en la práctica](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica/guia/es/)
+[![MCP 2 en la práctica](https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica/guia/)](https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)** · Licencia MIT
 
