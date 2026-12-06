@@ -177,4 +177,4 @@ Who does it: 🧠 person · ⚙️ script
 
 ## License
 
-MIT. See [LICENSE](LICENSE). More kits like this one, free at https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica, right on the internet.
+MIT. See [LICENSE](LICENSE). More kits like this one, free at https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica,/ right on the internet.

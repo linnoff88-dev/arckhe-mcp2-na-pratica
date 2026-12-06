@@ -175,4 +175,4 @@ Quem faz: 🧠 pessoa · ⚙️ script
 
 ## Licença
 
-MIT. Veja [LICENSE](LICENSE). Mais kits como este, grátis no https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica, direto na internet.
+MIT. Veja [LICENSE](LICENSE). Mais kits como este, grátis no https://linnoff88-dev.github.io/arckhe-mcp2-na-pratica,/ direto na internet.
